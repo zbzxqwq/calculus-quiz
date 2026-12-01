@@ -60,6 +60,8 @@
 ## 安装
 
 1. 下载 [`apk/calculus-quiz-v1.0.apk`](apk/calculus-quiz-v1.0.apk)（543 KB，体积主要花在 KaTeX 字体上）
+
+> 也可以直接在 [Releases](https://github.com/zbzxqwq/calculus-quiz\README.md/releases) 页面下载最新安装包。
 2. 手机上安装，允许"安装未知来源应用"
 3. 打开即用，**离线可跑**
 
