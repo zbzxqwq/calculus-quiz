@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+<meta name="theme-color" content="#ffffff" />
+<meta name="mobile-web-app-capable" content="yes" />
+<title>高数题库 · 高等数学（上）</title>
+<link rel="stylesheet" href="vendor/katex.min.css" />
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="mobile.css" />
+</head>
+<body>
+<div id="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">∮</div>
+      <div class="brand-txt">
+        <h1>高数题库</h1>
+        <p>高等数学（上）· 全七章</p>
+      </div>
+    </div>
+
+    <div class="side-group">
+      <div class="side-label">练习</div>
+      <button class="side-item action" data-act="all">
+        <span class="ico">≡</span><span>全部题目</span><em id="badge-all">1443</em>
+      </button>
+      <button class="side-item action" data-act="random">
+        <span class="ico">⤮</span><span>随机模拟</span><em>30题</em>
+      </button>
+      <button class="side-item action" data-act="wrong">
+        <span class="ico">✗</span><span>错题重练</span><em id="badge-wrong">0</em>
+      </button>
+      <button class="side-item action" data-act="fav">
+        <span class="ico">★</span><span>我的收藏</span><em id="badge-fav">0</em>
+      </button>
+    </div>
+
+    <div class="side-group">
+      <div class="side-label">按章节</div>
+      <div id="section-list" class="section-list"></div>
+    </div>
+
+    <div class="side-foot">
+      <button class="side-item action" data-act="stats"><span class="ico">▤</span><span>学习统计</span></button>
+      <div class="foot-note">题库依据《高等数学》第八版上册<br/>习题全解指导 全七章整理</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="crumbs" id="crumbs">选择一个小节，或直接开始全部练习</div>
+      <div class="top-stats" id="top-stats"></div>
+    </header>
+    <div class="scroll" id="view"></div>
+  </main>
+</div>
+
+<script src="vendor/katex.min.js"></script>
+<script src="app.js"></script>
+<script src="android.js"></script>
+</body>
+</html>
